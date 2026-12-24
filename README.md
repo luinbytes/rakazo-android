@@ -63,3 +63,7 @@ Keep API behavior compatible with [upstream Rakazo](https://github.com/elie222/r
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE).
+
+<p align="center">
+  <a href="https://luinbytes.dev"><img src=".github/luinbytes-88x31.gif" width="88" height="31" alt="luinbytes.dev"></a>
+</p>
